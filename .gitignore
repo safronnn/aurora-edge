@@ -1,0 +1,28 @@
+# Сборка OpenCV / RPM (не в git)
+aurora/opencv/opencv/
+aurora/opencv/lib/
+**/RPMS/
+**/*.rpm
+**/build/
+
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Локальные артефакты прогонов (новые замеры)
+metrics/P*/
+metrics/central_server.csv
+metrics/full_experiment/exp_*/
+!metrics/full_experiment/exp_20260604_233940/
+!metrics/full_experiment/exp_20260604_233940/**
+
+# Исходник клипа (пересобирается prepare_canonical_clip.py)
+assets/source_vtest.avi
+
+*.log
+.DS_Store
+Thumbs.db

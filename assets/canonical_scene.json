@@ -1,0 +1,85 @@
+{
+  "generated_utc": "2026-06-04T20:08:22.737146+00:00",
+  "generator": "host/prepare_canonical_clip.py",
+  "methodology_ref": "§7.1 Каноническая сцена",
+  "output": {
+    "path": "assets\\canonical_scene.mp4",
+    "width": 640,
+    "height": 480,
+    "fps": 8,
+    "total_frames": 480,
+    "duration_s": 60.0,
+    "sha256": "9bfc24792788ed91491e353a015a75fd0fccfcb75452f55b71628b0401a1f2a3"
+  },
+  "source": {
+    "path": "assets\\source_vtest.avi",
+    "url": "https://raw.githubusercontent.com/opencv/opencv/4.x/samples/data/vtest.avi",
+    "license": "BSD-3-Clause (OpenCV sample data: samples/data/vtest.avi)",
+    "scene": "стационарная камера, пешеходный плац (класс COCO person)",
+    "fps": 10.0,
+    "frames": 795,
+    "resolution": [
+      768,
+      576
+    ],
+    "sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf"
+  },
+  "timeline": [
+    {
+      "name": "idle",
+      "t_start_s": 0,
+      "seconds": 15,
+      "out_frames": 120,
+      "source_window": {
+        "start_frame": 312,
+        "length_frames": 150
+      },
+      "target_level": 0.05,
+      "measured_activity_mean": 0.0176,
+      "note": "0–15 c: тишина, 0–1 объект — выгода M5/M3"
+    },
+    {
+      "name": "event",
+      "t_start_s": 15,
+      "seconds": 20,
+      "out_frames": 160,
+      "source_window": {
+        "start_frame": 419,
+        "length_frames": 200
+      },
+      "target_level": 0.55,
+      "measured_activity_mean": 0.0318,
+      "note": "15–35 c: событие, 3–6 объектов — нагрузка M1/M2, работа M4"
+    },
+    {
+      "name": "peak",
+      "t_start_s": 35,
+      "seconds": 10,
+      "out_frames": 80,
+      "source_window": {
+        "start_frame": 504,
+        "length_frames": 100
+      },
+      "target_level": 0.95,
+      "measured_activity_mean": 0.0419,
+      "note": "35–45 c: пик, плотно — стресс канала на P3–P4"
+    },
+    {
+      "name": "decay",
+      "t_start_s": 45,
+      "seconds": 15,
+      "out_frames": 120,
+      "source_window": {
+        "start_frame": 312,
+        "length_frames": 150
+      },
+      "target_level": 0.15,
+      "measured_activity_mean": 0.0176,
+      "note": "45–60 c: спад, возврат к тишине — событийность"
+    }
+  ],
+  "capture_params": {
+    "jpeg_quality": 80,
+    "target_capture_fps": 8
+  }
+}

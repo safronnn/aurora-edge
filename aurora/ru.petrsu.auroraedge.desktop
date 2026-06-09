@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.petrsu.auroraedge
+Exec=ru.petrsu.auroraedge
+Name=Aurora Edge
+Name[ru]=Aurora Edge
+
+[X-Application]
+Permissions=Internet;Pictures
+OrganizationName=ru.petrsu.auroraedge
+ApplicationName=ru.petrsu.auroraedge
